@@ -4,7 +4,6 @@
     "github": "GitHub",
     "editor": "前往编辑器",
     "donate": "捐赠",
-    "login": "登录",
     "logout": "退出登录",
     "loggingOut": "正在退出登录…",
     "menu": "菜单",
@@ -272,23 +271,6 @@
         "title": "正在处理你的录制",
         "subtitle": "正在为编辑器准备你的视频…"
       }
-    }
-  },
-  "login": {
-    "title": "登录",
-    "subtitle": "选择你偏好的方式以继续",
-    "backToHome": "返回首页",
-    "disclaimer": "继续即表示你接受我们的<terms>服务条款</terms>和<privacy>隐私政策</privacy>。",
-    "providers": {
-      "google": "使用 Google 继续",
-      "github": "使用 GitHub 继续",
-      "twitch": "使用 Twitch 继续",
-      "groupLabel": "登录选项",
-      "loading": "正在连接……"
-    },
-    "errors": {
-      "generic": "登录出错。请重试。",
-      "signIn": "使用 {provider} 登录时出错"
     }
   },
   "placeholder": {
@@ -1015,7 +997,41 @@
           "label": "动画 GIF",
           "desc": "1280 × 720 • 无声循环播放"
         }
-      }
+      },
+      "videoTitle": "导出视频",
+      "format": "格式",
+      "formats": {
+        "mp4": "MP4",
+        "webm": "WebM",
+        "gif": "GIF"
+      },
+      "targetBitrate": "目标码率",
+      "social": "社交",
+      "balanced": "均衡",
+      "youtube": "YouTube",
+      "maxHq": "最高画质",
+      "custom": "自定义",
+      "slider": "滑杆",
+      "customBitrate": "自定义码率",
+      "bitrateRange": {
+        "tiny": "极小",
+        "highQuality": "高清",
+        "master": "母带级"
+      },
+      "frameRate": "帧率",
+      "frameRates": {
+        "standard": "标准",
+        "ultraSmooth": "超流畅",
+        "highRefresh": "高刷新率"
+      },
+      "resolution": "分辨率",
+      "qualityTags": {
+        "recommended": "推荐",
+        "maxClarity": "最高清晰度"
+      },
+      "gifTitle": "动图 GIF 导出",
+      "gifDescription": "动图 GIF 以 720p（24 帧）导出且不含音频，适合嵌入网页、GitHub 和文档。",
+      "exportFormat": "导出 {format}"
     },
     "photoMode": {
       "title": "图像编辑模式",

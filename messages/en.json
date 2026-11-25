@@ -4,7 +4,6 @@
     "github": "GitHub",
     "editor": "Go to editor",
     "donate": "Donate",
-    "login": "Sign in",
     "logout": "Sign out",
     "loggingOut": "Signing out...",
     "menu": "Menu",
@@ -272,23 +271,6 @@
         "title": "Processing your recording",
         "subtitle": "Preparing your video for the editor..."
       }
-    }
-  },
-  "login": {
-    "title": "Sign in",
-    "subtitle": "Choose your preferred method to continue",
-    "backToHome": "Back to home",
-    "disclaimer": "By continuing, you accept our <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>.",
-    "providers": {
-      "google": "Continue with Google",
-      "github": "Continue with GitHub",
-      "twitch": "Continue with Twitch",
-      "groupLabel": "Sign in options",
-      "loading": "Connecting..."
-    },
-    "errors": {
-      "generic": "Error signing in. Please try again.",
-      "signIn": "Error signing in with {provider}"
     }
   },
   "placeholder": {
@@ -986,6 +968,40 @@
     "export": {
       "button": "Export",
       "title": "Export Quality",
+      "videoTitle": "Export Video",
+      "format": "Format",
+      "formats": {
+        "mp4": "MP4",
+        "webm": "WebM",
+        "gif": "GIF"
+      },
+      "targetBitrate": "Target Bitrate",
+      "social": "Social",
+      "balanced": "Balanced",
+      "youtube": "YouTube",
+      "maxHq": "Max HQ",
+      "custom": "Custom",
+      "slider": "Slider",
+      "customBitrate": "Custom Bitrate",
+      "bitrateRange": {
+        "tiny": "Tiny",
+        "highQuality": "HQ",
+        "master": "Master"
+      },
+      "frameRate": "Frame Rate",
+      "frameRates": {
+        "standard": "Standard",
+        "ultraSmooth": "Ultra Smooth",
+        "highRefresh": "High Refresh"
+      },
+      "resolution": "Resolution",
+      "qualityTags": {
+        "recommended": "Recommended",
+        "maxClarity": "Max Clarity"
+      },
+      "gifTitle": "Animated GIF Export",
+      "gifDescription": "Animated GIFs export at 720p (24 fps) without audio, ideal for embeds, GitHub, and documentation.",
+      "exportFormat": "Export {format}",
       "recommended": "RECOMMENDED",
       "noBackground": "transparent",
       "solidBackground": "SOLID BACKGROUND",

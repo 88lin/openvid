@@ -4,13 +4,13 @@ import { RecordingProvider } from "@/app/contexts/RecordingContext";
 
 export default async function EditorLayout({ children }: { children: React.ReactNode }) {
     return (
-        <RecordingProvider>
-            <Mockup3dProvider>
-                <div id="editor-root" className="min-h-screen bg-background">
-                    {children}
-                </div>
-            </Mockup3dProvider>
-            <RecordingOverlay />
-        </RecordingProvider>
-    );
+                    <RecordingProvider>
+                <Mockup3dProvider>
+                    <div id="editor-root" className="min-h-screen bg-background">
+                        {children}
+                    </div>
+                </Mockup3dProvider>
+                <RecordingOverlay />
+            </RecordingProvider>
+            );
 }

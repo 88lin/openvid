@@ -1,16 +1,19 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Link } from "@/navigation";
+import { Link, useRouter } from "@/navigation";
 import { Icon } from "@iconify/react";
+import { hasAnyVideo } from "@/lib/video-cache-utils";
 import * as Dialog from "@radix-ui/react-dialog";
 import Image from "next/image";
+import { Button } from "@/components/ui/button";
 import { useTranslations } from "next-intl";
 
 export function MobileMenu() {
   const t = useTranslations('header');
+  const router = useRouter();
   const [isOpen, setIsOpen] = useState(false);
-
+  const [hasCachedVideo, setHasCachedVideo] = useState(false);
   const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
@@ -19,6 +22,23 @@ export function MobileMenu() {
     });
 
     return () => cancelAnimationFrame(frameId);
+  }, []);
+
+  useEffect(() => {
+    const checkVideo = () => {
+      hasAnyVideo().then(setHasCachedVideo).catch(() => { });
+    };
+
+    checkVideo();
+
+    const handleVisibilityChange = () => {
+      if (!document.hidden) {
+        checkVideo();
+      }
+    };
+
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+    return () => document.removeEventListener("visibilitychange", handleVisibilityChange);
   }, []);
 
   const closeMenu = () => setIsOpen(false);
@@ -99,7 +119,7 @@ export function MobileMenu() {
               </Link>
 
               <a
-                href="https://github.com/88lin/openvid"
+                href="https://github.com/CristianOlivera1/openvid"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={closeMenu}
@@ -113,7 +133,6 @@ export function MobileMenu() {
               <a
                 href="https://blog.88lin.eu.org/coffee"
                 target="_blank"
-                rel="noopener noreferrer"
                 onClick={closeMenu}
                 className="flex items-center gap-3 px-4 py-3 text-neutral-300 hover:text-white hover:bg-white/5 rounded-lg transition-colors"
               >

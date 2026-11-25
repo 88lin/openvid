@@ -9,6 +9,8 @@ import type { ImageExportFormat } from "@/types/image-project.types";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
+import Link from "next/link";
 import { TooltipAction } from "@/components/ui/tooltip-action";
 
 interface ImageExportProgress {
@@ -51,7 +53,6 @@ export function EditorTopBar({
     const t = useTranslations("editor.topBar");
     const [showAlert, setShowAlert] = useState(false);
     const [prevStatus, setPrevStatus] = useState<string>(exportProgress.status);
-
     if (exportProgress.status !== prevStatus) {
         setPrevStatus(exportProgress.status);
         if (exportProgress.status === "error") {

@@ -4,7 +4,6 @@
     "github": "GitHub",
     "editor": "에디터로 이동",
     "donate": "후원하기",
-    "login": "로그인",
     "logout": "로그아웃",
     "loggingOut": "로그아웃 중...",
     "menu": "메뉴",
@@ -272,23 +271,6 @@
         "title": "녹화 영상 처리 중",
         "subtitle": "에디터에서 사용할 동영상을 준비하고 있습니다..."
       }
-    }
-  },
-  "login": {
-    "title": "로그인",
-    "subtitle": "계속하려면 원하는 방법을 선택하세요",
-    "backToHome": "홈으로 돌아가기",
-    "disclaimer": "계속 진행하면 저희 <terms>이용약관</terms> 및 <privacy>개인정보 처리방침</privacy>에 동의하게 됩니다.",
-    "providers": {
-      "google": "Google로 계속하기",
-      "github": "GitHub로 계속하기",
-      "twitch": "Twitch로 계속하기",
-      "groupLabel": "로그인 옵션",
-      "loading": "연결 중..."
-    },
-    "errors": {
-      "generic": "로그인 중 오류가 발생했습니다. 다시 시도해 주세요.",
-      "signIn": "{provider}로 로그인하는 중 오류가 발생했습니다"
     }
   },
   "placeholder": {
@@ -986,6 +968,40 @@
     "export": {
       "button": "내보내기",
       "title": "내보내기 화질",
+      "videoTitle": "동영상 내보내기",
+      "format": "형식",
+      "formats": {
+        "mp4": "MP4",
+        "webm": "WebM",
+        "gif": "GIF"
+      },
+      "targetBitrate": "목표 비트레이트",
+      "social": "소셜",
+      "balanced": "균형",
+      "youtube": "YouTube",
+      "maxHq": "최고 화질",
+      "custom": "사용자 지정",
+      "slider": "슬라이더",
+      "customBitrate": "사용자 지정 비트레이트",
+      "bitrateRange": {
+        "tiny": "낮음",
+        "highQuality": "고화질",
+        "master": "최고"
+      },
+      "frameRate": "프레임 속도",
+      "frameRates": {
+        "standard": "표준",
+        "ultraSmooth": "매우 부드럽게",
+        "highRefresh": "높은 주사율"
+      },
+      "resolution": "해상도",
+      "qualityTags": {
+        "recommended": "추천",
+        "maxClarity": "최고 선명도"
+      },
+      "gifTitle": "애니메이션 GIF 내보내기",
+      "gifDescription": "GIF는 오디오 없이 720p(24fps)로 내보냅니다. 웹 페이지, GitHub, 문서에 삽입하기 좋습니다.",
+      "exportFormat": "{format} 내보내기",
       "recommended": "추천",
       "noBackground": "투명",
       "solidBackground": "단색 배경",

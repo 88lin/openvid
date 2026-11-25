@@ -7,7 +7,6 @@
     "menu": "Меню",
     "screen": "Запись",
     "close": "Закрыть",
-    "login": "Войти",
     "logout": "Выйти",
     "loggingOut": "Выход...",
     "videoEditor": "Видеоредактор",
@@ -953,6 +952,40 @@
     "export": {
       "button": "Экспорт",
       "title": "Качество экспорта",
+      "videoTitle": "Экспорт видео",
+      "format": "Формат",
+      "formats": {
+        "mp4": "MP4",
+        "webm": "WebM",
+        "gif": "GIF"
+      },
+      "targetBitrate": "Битрейт",
+      "social": "Соцсети",
+      "balanced": "Сбалансированный",
+      "youtube": "YouTube",
+      "maxHq": "Максимальное качество",
+      "custom": "Вручную",
+      "slider": "Настройка",
+      "customBitrate": "Пользовательский битрейт",
+      "bitrateRange": {
+        "tiny": "Низкое",
+        "highQuality": "Высокое",
+        "master": "Максимум"
+      },
+      "frameRate": "Частота кадров",
+      "frameRates": {
+        "standard": "Стандартная",
+        "ultraSmooth": "Плавное видео",
+        "highRefresh": "Высокая частота"
+      },
+      "resolution": "Разрешение",
+      "qualityTags": {
+        "recommended": "Рекомендуем",
+        "maxClarity": "Максимальная чёткость"
+      },
+      "gifTitle": "Экспорт анимированного GIF",
+      "gifDescription": "GIF экспортируется в 720p (24 кадра/с) без звука. Подходит для встраивания, GitHub и документации.",
+      "exportFormat": "Экспорт {format}",
       "recommended": "РЕКОМЕНДУЕМ",
       "noBackground": "прозрачный",
       "solidBackground": "СПЛОШНОЙ ФОН",
@@ -1294,23 +1327,6 @@
       "nature_landscape": "Природный пейзаж",
       "aurora_borealis": "Северное сияние",
       "gradient_wallpaper": "Градиентные обои"
-    }
-  },
-  "login": {
-    "title": "Вход",
-    "subtitle": "Выберите предпочтительный способ входа",
-    "backToHome": "На главную",
-    "disclaimer": "Продолжая, вы принимаете наши <terms>Условия использования</terms> и <privacy>Политику конфиденциальности</privacy>.",
-    "providers": {
-      "google": "Продолжить с Google",
-      "github": "Продолжить с GitHub",
-      "twitch": "Продолжить с Twitch",
-      "groupLabel": "Варианты входа",
-      "loading": "Подключение..."
-    },
-    "errors": {
-      "generic": "Ошибка входа. Попробуйте ещё раз.",
-      "signIn": "Ошибка входа через {provider}"
     }
   },
   "userMenu": {

@@ -839,6 +839,8 @@ export function LayersPanelInner({
                     })()
                 )}
             </div>
+            <div className="shrink-0 px-2 py-1.5 flex items-center justify-end">
+            </div>
             {selectedIds.length > 1 && (
                 <div className="shrink-0 border-t border-border px-2 py-1.5 flex items-center gap-1">
                     <span className="flex-1 text-[11px] text-muted-foreground">

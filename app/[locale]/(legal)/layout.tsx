@@ -12,14 +12,14 @@ export const metadata: Metadata = {
 
 export default function LegalLayout({ children }: { children: React.ReactNode }) {
     return (
-        <RecordingProvider>
-            <div className="min-h-screen flex flex-col bg-[#09090B] dark">
-                <Header />
-                <div className="grow pt-24 pb-16">
-                    {children}
+                    <RecordingProvider>
+                <div className="min-h-screen flex flex-col bg-[#09090B] dark">
+                    <Header />
+                    <div className="grow pt-24 pb-16">
+                        {children}
+                    </div>
+                    <Footer />
                 </div>
-                <Footer />
-            </div>
-        </RecordingProvider>
-    );
+            </RecordingProvider>
+            );
 }

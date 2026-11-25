@@ -1174,6 +1174,7 @@ export default function Editor() {
         prevImageExportStatusRef.current = imageExportProgress.status;
     }, [imageExportProgress.status]);
 
+
     const handleExport = useCallback((quality: ExportQuality, fps?: number, bitrate?: number) => {
         isExportingRef.current = true;
         for (const audioEl of audioElementsRef.current.values()) {
@@ -1218,6 +1219,11 @@ export default function Editor() {
             isExportingRef.current = false;
         });
     }, [videoBlob, selectedWallpaper, trimRange, muteOriginalAudio, videoHasAudioTrack, audioTracks, uploadedAudios, masterVolume, videoClips, globalSpeed, exportVideo, setIsPlaying]);
+
+    const handleExportRef = useRef(handleExport);
+    useEffect(() => {
+        handleExportRef.current = handleExport;
+    }, [handleExport]);
 
     const showNewVideosBadge = useCallback((count: number) => {
         if (newVideosBadgeTimeoutRef.current) {
